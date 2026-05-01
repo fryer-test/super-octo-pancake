@@ -52,3 +52,11 @@ export const Small: Story = {
     label: 'Button',
   },
 };
+
+export const CustomBackground: Story = {
+  args: {
+    primary: true,
+    label: 'Save',
+    backgroundColor: '#2f855a',
+  },
+};
